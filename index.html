@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Learn VLC</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">▶</span><span>Learn VLC</span></div>
+      <label class="import-button" for="video-file">Open course video</label>
+      <input id="video-file" type="file" accept="video/*" hidden />
+    </header>
+
+    <main class="app-shell">
+      <aside class="sidebar">
+        <p class="eyebrow">My learning</p>
+        <nav>
+          <button class="nav-item active">All courses <span>1</span></button>
+          <button class="nav-item">In progress <span>1</span></button>
+          <button class="nav-item">Completed <span>0</span></button>
+        </nav>
+        <div class="course-card">
+          <div class="course-thumb">COURSE<br />01</div>
+          <div>
+            <strong>Introduction to Focus</strong>
+            <small id="course-progress-label">0% complete</small>
+          </div>
+        </div>
+        <p class="sidebar-note">Everything stays on this device. No account or upload required.</p>
+      </aside>
+
+      <section class="content">
+        <div class="page-heading">
+          <div>
+            <p class="eyebrow">Continue learning</p>
+            <h1>Introduction to Focus</h1>
+            <p class="muted">Module 1 · Building a distraction-free practice</p>
+          </div>
+          <div class="progress-ring"><span id="progress-percent">0%</span><small>progress</small></div>
+        </div>
+
+        <section class="player-panel">
+          <video id="player" controls preload="metadata"></video>
+          <div id="video-empty" class="video-empty">
+            <div class="play-circle">▶</div>
+            <h2>Open your course video</h2>
+            <p>Choose a local video file to begin. Playback position is saved automatically.</p>
+            <label class="primary-button" for="video-file">Choose video</label>
+          </div>
+        </section>
+
+        <div class="toolbar">
+          <button id="bookmark-button" class="tool-button">🔖 Bookmark <span>B</span></button>
+          <button id="note-button" class="tool-button">✎ Add note <span>N</span></button>
+          <label class="speed-control">Speed
+            <select id="speed-select"><option>0.75</option><option selected>1</option><option>1.25</option><option>1.5</option><option>2</option></select>
+          </label>
+          <span id="current-time" class="time-label">00:00</span>
+        </div>
+
+        <div class="workspace-grid">
+          <section class="panel">
+            <div class="panel-heading"><h2>Transcript</h2><input id="transcript-search" type="search" placeholder="Search transcript" /></div>
+            <div id="transcript" class="transcript"></div>
+          </section>
+          <aside class="right-column">
+            <section class="panel">
+              <div class="panel-heading"><h2>Bookmarks</h2><span id="bookmark-count" class="count">0</span></div>
+              <div id="bookmarks" class="empty-state">Bookmarks will appear here.</div>
+            </section>
+            <section class="panel quiz-panel">
+              <div class="panel-heading"><h2>Quick check</h2><span class="count">1/1</span></div>
+              <p><strong>Which habit best protects focused work?</strong></p>
+              <label><input type="radio" name="quiz" value="wrong" /> Keeping every notification on</label>
+              <label><input type="radio" name="quiz" value="right" /> Removing distractions before starting</label>
+              <label><input type="radio" name="quiz" value="wrong" /> Switching tasks whenever bored</label>
+              <button id="quiz-button" class="secondary-button">Check answer</button>
+              <p id="quiz-result" class="quiz-result"></p>
+            </section>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <dialog id="note-dialog">
+      <form method="dialog" id="note-form">
+        <h2>Add note</h2>
+        <p class="muted">This note will be linked to <span id="note-time">00:00</span>.</p>
+        <textarea id="note-text" rows="5" placeholder="What do you want to remember?"></textarea>
+        <div class="dialog-actions"><button value="cancel" class="secondary-button">Cancel</button><button value="save" class="primary-button">Save note</button></div>
+      </form>
+    </dialog>
+    <script src="app.js"></script>
+  </body>
+</html>

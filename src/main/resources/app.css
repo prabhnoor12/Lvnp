@@ -1,0 +1,50 @@
+.root { -fx-font-family: "Segoe UI", sans-serif; -fx-background-color: #f7faf6; }
+.tool-bar { -fx-background-color: white; -fx-border-color: #dde5de; -fx-padding: 12px; }
+.button { -fx-background-color: #2e6b4d; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 7px; -fx-padding: 9px 14px; }
+.sidebar { -fx-background-color: #eef4ef; -fx-border-color: #dde5de; -fx-border-width: 0 1px 0 0; }
+.sidebar .label:first-child { -fx-text-fill: #2e6b4d; -fx-font-size: 11px; -fx-font-weight: bold; }
+.welcome { -fx-text-fill: #a9b9ac; -fx-font-size: 18px; -fx-text-alignment: center; -fx-background-color: #14231a; -fx-max-width: infinity; -fx-max-height: infinity; }
+.status { -fx-text-fill: #6d786f; }
+.shell-sidebar { -fx-background-color: #173b2a; }
+.shell-identity { -fx-padding: 4px 10px 4px 10px; }
+.app-brand { -fx-text-fill: white; -fx-font-size: 23px; -fx-font-weight: bold; }
+.app-tagline { -fx-text-fill: #b7d2bf; -fx-font-size: 11px; }
+.shell-navigation .toggle-button { -fx-background-color: transparent; -fx-text-fill: #d8e8dc; -fx-font-size: 13px; -fx-font-weight: bold; -fx-background-radius: 8px; -fx-padding: 11px 12px; }
+.shell-navigation .toggle-button:hover { -fx-background-color: #285a40; }
+.shell-navigation .toggle-button:selected { -fx-background-color: #d9f0df; -fx-text-fill: #173b2a; }
+.shell-header { -fx-background-color: white; -fx-border-color: #dde5de; -fx-border-width: 0 0 1px 0; }
+.shell-page-title { -fx-text-fill: #183522; -fx-font-size: 24px; -fx-font-weight: bold; }
+.shell-account { -fx-padding: 14px 10px 0 10px; -fx-border-color: #4d765d; -fx-border-width: 1px 0 0 0; }
+.shell-account .label:first-child { -fx-text-fill: white; -fx-font-weight: bold; }
+.shell-account .label { -fx-text-fill: #b7d2bf; -fx-font-size: 11px; }
+.shell-sign-out { -fx-background-color: #285a40; -fx-text-fill: white; -fx-font-size: 11px; -fx-padding: 7px 10px; }
+.screen { -fx-background-color: #f7faf6; }
+.screen-heading { -fx-font-size: 26px; -fx-font-weight: bold; -fx-text-fill: #183522; }
+.dashboard-welcome { -fx-font-size: 30px; -fx-font-weight: bold; -fx-text-fill: #183522; }
+.dashboard-summary { -fx-text-fill: #6d786f; -fx-font-size: 14px; }
+.dashboard-hero { -fx-background-color: linear-gradient(to right, #e3f2e7, #f5faf6); -fx-background-radius: 14px; -fx-padding: 24px; -fx-border-color: #d2e5d6; -fx-border-radius: 14px; }
+.dashboard-section-title { -fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #183522; }
+.primary-action { -fx-background-color: #2e6b4d; }
+.secondary-action { -fx-background-color: white; -fx-text-fill: #2e6b4d; -fx-border-color: #b9d1bf; -fx-border-radius: 7px; }
+.dashboard-scroll { -fx-background-color: transparent; -fx-background: transparent; }
+.dashboard-scroll > .viewport { -fx-background-color: transparent; }
+.course-card-grid { -fx-padding: 4px; }
+.course-card { -fx-background-color: white; -fx-background-radius: 12px; -fx-border-color: #dce8de; -fx-border-radius: 12px; -fx-padding: 16px; -fx-effect: dropshadow(three-pass-box, rgba(30,70,45,0.08), 8, 0, 0, 2); }
+.course-card:hover { -fx-border-color: #75a783; -fx-effect: dropshadow(three-pass-box, rgba(30,70,45,0.16), 12, 0, 0, 3); }
+.course-card-title { -fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: #183522; }
+.course-card-description { -fx-text-fill: #6d786f; -fx-font-size: 12px; }
+.course-card-progress-label { -fx-text-fill: #2e6b4d; -fx-font-size: 12px; -fx-font-weight: bold; }
+.course-card .progress-bar { -fx-accent: #4d9566; }
+.course-card-action { -fx-background-color: #eef6ef; -fx-text-fill: #2e6b4d; -fx-font-size: 12px; }
+.quick-actions { -fx-background-color: white; -fx-border-color: #dce8de; -fx-border-radius: 10px; -fx-background-radius: 10px; -fx-padding: 14px; -fx-alignment: center-left; }
+.quick-actions .label { -fx-text-fill: #6d786f; }
+.analytics-card { -fx-background-color: white; -fx-background-radius: 10px; -fx-border-color: #dce8de; -fx-border-radius: 10px; -fx-padding: 14px; }
+.analytics-card-title { -fx-text-fill: #6d786f; -fx-font-size: 12px; }
+.analytics-value { -fx-text-fill: #183522; -fx-font-size: 24px; -fx-font-weight: bold; }
+.dashboard-empty { -fx-background-color: white; -fx-border-color: #dce8de; -fx-border-radius: 10px; -fx-background-radius: 10px; -fx-padding: 28px; -fx-text-fill: #6d786f; }
+.player-header { -fx-background-color: white; -fx-padding: 16px 18px 13px 18px; -fx-border-color: #dce8de; -fx-border-width: 0 0 1px 0; }
+.player-lesson-title { -fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #183522; }
+.player-lesson-meta { -fx-font-size: 12px; -fx-text-fill: #6d786f; }
+.player-navigation-button { -fx-background-color: #eef6ef; -fx-text-fill: #2e6b4d; -fx-font-size: 12px; }
+.player-navigation-button:disabled { -fx-opacity: 0.45; }
+.welcome { -fx-background-radius: 12px; -fx-padding: 24px; }
